@@ -1,0 +1,279 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5f0ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #542b83;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #e2c8ff;
+}
+
+/* HOMEPAGE HERO */
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(135deg, #542b83, #9b72cf);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background-color: #8052b5;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #542b83;
+    transform: translateY(-2px);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    color: #542b83;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* FORMS */
+
+.form-container {
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(84, 43, 131, 0.12);
+}
+
+.form-container h1 {
+    color: #542b83;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #542b83;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d7c8e8;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #8052b5;
+    box-shadow: 0 0 5px rgba(128, 82, 181, 0.3);
+}
+
+.form-container button {
+    width: 100%;
+    margin-top: 22px;
+}
+
+/* DASHBOARD */
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.dashboard-container h1 {
+    color: #542b83;
+    margin-bottom: 10px;
+}
+
+.dashboard-card {
+    background-color: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(84, 43, 131, 0.1);
+}
+
+.dashboard-card h2 {
+    color: #542b83;
+    margin-bottom: 20px;
+}
+
+.dashboard-card p {
+    margin: 12px 0;
+}
+
+.dashboard-links {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* STUDENT TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #542b83;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #f2eaff;
+}
+
+td a {
+    color: #7545a8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #542b83;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .dashboard-links {
+        flex-direction: column;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .form-container {
+        padding: 22px;
+    }
+}
